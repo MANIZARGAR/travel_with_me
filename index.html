@@ -1,0 +1,537 @@
+<html>
+    <head>
+        <title>TripTok-ManiZargar</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous"/>
+        <Style>
+            *{
+                margin: 0;
+                padding: 0;
+                font-family: Vazir;
+            }
+            .header{
+                height: 100%;
+                background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url(images/banner1.jpg);
+                background-size: cover;
+                background-position: center;
+                background-attachment: fixed;
+                padding: 20px;
+                color: #fff;
+                text-align: center;
+            }
+
+            .header img{
+                width: 170px;
+                float:left;
+            }
+
+            .login-btn{
+                width: 100px;
+                padding: 8px 0;
+                outline: none !important;
+                border: 2px solid #fff;
+                border-radius: 50px;
+                background: transparent;
+                color: #fff;
+                float: right;
+            }
+
+            .header h1{
+                padding-top: 260px;
+                padding-bottom: 0;
+                font-size: 55px;
+            }
+
+            .header p{
+                margin: 18px 0;
+            }
+
+            .input-group{
+                width: 90% !important;
+                max-width: 500px;
+                border-radius: 30px;
+                background: #fff;
+                margin: auto;
+                padding: 2px;
+            }
+
+            .input-group input{
+                text-align: right;
+                direction: rtl;
+            }
+
+            .form-control{
+                border: 0 !important;
+                border-radius: 30px  !important;
+                margin: 2px;
+                box-shadow: none;
+            }
+
+
+            .input-group-text{
+                width: 100px;
+                background-image: linear-gradient(#00ff7e, #1f3d90 );
+                border: 0 !important;
+                border-radius: 30px !important;
+                box-shadow: none !important;
+
+            }
+
+            .input-group-text button{
+                color: white !important;
+                font-size: 13px;
+
+            }
+
+            /* features*/
+
+            .features{
+            padding: 100px 0;
+            }
+
+
+            h1{
+                text-align: center;
+                padding-bottom: 30px;
+            }
+
+            .features-img{
+                position: relative;
+            }
+
+            .features-img img{
+                width: 100%;
+            }
+
+            .price{
+                width: 50px;
+                height: 50px;
+                background: #ff5722;
+                color: #fff;
+                font-weight: 500;
+                border-radius: 50%;
+                padding: 10px;
+                box-shadow: 0 0 10px 1px rgba(37,73,214,0.18);
+                position: absolute;
+                left: 20px;
+                bottom: -25px;
+            }
+
+            .price p{
+                margin-top: 5px;
+            }
+
+
+            .rating{
+                padding: 3px;
+                float: right;
+                background: #fff;
+                bottom: -1px;
+                position: absolute;
+                right: 0;
+                
+            }
+
+            .features-box i{
+                font-size: 15px;
+                color: #ff5722;
+            }
+
+            .features-details{
+                padding: 20px;
+                text-align: justify;
+                direction: rtl;
+            }
+
+            .features-details h4{
+
+                font-weight: 900;
+                margin-top: 20px
+            }
+
+            .features-details i{
+                margin-left: 5px;
+                margin-right: 5px;
+            }
+
+            .features-box{
+                box-shadow: 0 0 10px 1px rgba(37,73,214,0.18);
+                margin-bottom: 30px;
+            }
+
+            /*gallery*/
+            .gallery{
+                padding: 100px 0;
+                background: #efefef;
+            }
+
+            .gallery-box img{
+                width: 100%;
+                border-radius: 10px;
+                cursor: pointer;
+                transition: 0.5s;
+            }
+
+            .gallery-box img:hover{
+                transform: scale(1.1);
+            }
+
+            .gallery-box h4{
+                width: 200px;
+                text-align: center;
+                font-weight: 900;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                color: #fff;
+                text-shadow: -2px 2px 2px #000;
+                transform: translate(-50%,-50%);
+                font-size: 20px;
+            }
+
+            .gallery-box{
+                position: relative;
+            margin-bottom: 30px;
+
+            }
+
+            .banner{
+                padding-top: 14%;
+                height: 80%;
+                background-image: url(images/banner2.jpg);
+                background-position: center;
+                background-size: cover;
+                background-attachment: fixed;
+            }
+
+            .banner-highlights{
+                padding: 70px 0;
+                background: rgba(0,0,0,0.7);
+                text-align: center;
+                color: #fff;
+            }
+
+            .booking-btn{
+                margin-top: 20px;
+                width: 120px;
+                padding: 8px 0;
+                outline: none !important;
+                border: 2px solid #fff;
+                border-radius: 50px;
+                background: transparent;
+                color: #fff;
+                margin-bottom: 30px;
+
+            }
+
+            /*users-feedback*/
+
+            .users-feedback{
+                padding: 100px 0;
+            }
+            .user-review{
+                text-align: center;
+                box-shadow: 0 0 10px 0 rgba(0, 0, 100, 0.2);
+                padding-bottom: 50px;
+            }
+
+            .user-review p{
+                padding: 0px 10px 10px 10px ;
+                text-align: justify;
+                text-align-last:center;
+            }
+
+            .users-feedback img{
+                width: 60px;
+                height: 60px;
+                border-radius: 50%;
+                margin: -30px 0 20px 40%;
+            }
+
+            .user-review p::before{
+                content: '\201d';
+                font-size: 80px;
+                color: #6495ed;
+                font-family: sans-serif;
+                display: block;
+                height: 60px;
+            }
+
+            /*footer*/
+            .footer{
+                direction: rtl;
+                padding: 100px 20px 15px;
+                background-image: linear-gradient(#2d557d, #9610fd);
+                color: #fff;
+            }
+
+            .footer-logo{
+                width: 150px;
+                margin-top: 15px;
+                margin-bottom: 15px;
+                margin-right: 35px;
+                
+            }
+
+            .footer h4{
+                text-align: right;
+                margin-top: 15px;
+                margin-bottom: 25px;
+                padding-right: 35px;
+                
+            }
+
+            .footer p{
+                font-size: 12px;
+                text-align: justify;
+                padding-right: 35px;
+
+            }
+
+            .footer .row i{
+                padding-left: 20px;
+                font-size: 15px;
+            }
+
+            .footer hr{
+                margin-top: 10px;
+                background: #efefef;
+            }
+            .footer .copyright{
+                text-align: center;
+            }
+
+            .fa-heart{
+                margin: 0 5px;
+                color: #f44336;
+                text-shadow: 0px 0px 10px red;
+            }
+        </Style>
+    </head>    
+    <body>
+        <section class="header">
+            <div class="container">
+                <img src="images/triptok.png">
+                <button type="button" class="login-btn">ورود</button>
+            </div>
+            <h1> در سرتاسر جهان مسافرت کنید</h1>
+            <p> مارا در اینستاگرام دنبال کنید</p>
+            <div class="input-group">
+                <div class="input-group-text">
+                    <button typer="submit" class="btn">جستوجو</button>
+                </div>
+                <input type="text" class="form-control" placeholder="کجا میری؟  ;)">
+            </div>
+        </section>
+
+        <section class="features">
+            <h1>مقاصد ویژه</h1>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="features-box">
+                            <div class="features-img">
+                                <img src="images/1.jpg">
+                                <div class="price">
+                                    <p>78$</p>
+                                </div>
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fa fa-star-half-alt"></i>
+                                        <i class="far fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="features-details">
+                                <h4>نیویورک</h4>
+                                <p>
+                                    لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبو
+                                </p>
+                                <div>
+                                    <span><i class="fa fa-map-marker"></i>نیویورک</span>
+                                    <span><i class="fa fa-sun"></i>چهار روز </span>
+                                    <span><i class="fa fa-moon"></i>سه شب</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="features-box">
+                            <div class="features-img">
+                                <img src="images/2.jpg">
+                                <div class="price">
+                                    <p>87$</p>
+                                </div>
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fa fa-star-half-alt"></i>
+                                        <i class="far fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="features-details">
+                                <h4>نیویورک</h4>
+                                <p>
+                                    لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبو
+                                </p>
+                                <div>
+                                    <span><i class="fa fa-map-marker"></i>نیویورک</span>
+                                    <span><i class="fa fa-sun"></i>چهار روز </span>
+                                    <span><i class="fa fa-moon"></i>سه شب</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div><div class="col-md-4">
+                        <div class="features-box">
+                            <div class="features-img">
+                                <img src="images/3.jpg">
+                                <div class="price">
+                                    <p>90$</p>
+                                </div>
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="features-details">
+                                <h4>قزوین</h4>
+                                <p>
+                                    لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبو
+                                </p>
+                                <div>
+                                    <span><i class="fa fa-map-marker"></i>قزوین</span>
+                                    <span><i class="fa fa-sun"></i>پنج روز </span>
+                                    <span><i class="fa fa-moon"></i>چهار شب</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+        <section class="gallery">
+            <h1>گالری تصاویر</h1>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="gallery-box">
+                            <img src="images/travel-1.jpg">
+                            <h4>نیویورک</h4>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="gallery-box">
+                            <img src="images/travel-2.jpg">
+                            <h4>فرانسه</h4>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="gallery-box">
+                            <img src="images/travel-3.jpg">
+                            <h4>نمیدونم کجاست</h4>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="gallery-box">
+                            <img src="images/travel-4.jpg">
+                            <h4>عکاس</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="banner">
+            <div class="banner-highlights">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <button type="button" class="booking-btn">رزرو بلیط</button>
+                        </div>
+                        <div class="col-md-8">
+                            <h2>تخفیف تا 30% برای مقاصد ویژه</h2>
+                            <p> همین حالا الان مقصدتت انتخاب کن</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="users-feedback">
+            <h1>نظرات کاربران</h1>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="user-review">
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempore doloribus possimus illo dolores perspiciatis inventore, optio dolorum dignissimos illum quisquam minus sint accusamus placeat necessitatibus eius, vero nostrum! Quos, autem.</p>
+                            <h5>Alex</h5>
+                            <small>New York</small>
+                        </div>
+                        <img src="images/user1.jpg">
+                    </div>
+                    <div class="col-md-4">
+                        <div class="user-review">
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempore doloribus possimus illo dolores perspiciatis inventore, optio dolorum dignissimos illum quisquam minus sint accusamus placeat necessitatibus eius, vero nostrum! Quos, autem.</p>
+                            <h5>Mani Zargar</h5>
+                            <small>Tehran</small>
+                        </div>
+                        <img src="images/manizargar.jpg">
+                    </div>
+                    <div class="col-md-4">
+                        <div class="user-review">
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempore doloribus possimus illo dolores perspiciatis inventore, optio dolorum dignissimos illum quisquam minus sint accusamus placeat necessitatibus eius, vero nostrum! Quos, autem.</p>
+                            <h5>Jully</h5>
+                            <small>New York</small>
+                        </div>
+                        <img src="images/user3.jpg">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <img src="images/triptok.png" class="footer-logo">
+                        <p>
+                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبو
+                        </p>
+                    </div>
+                    <div class="col-md-3">
+                        <h4>امکانات</h4>
+                        <p>پیشنهادات</p>
+                        <p>نطرات کاربران</p>
+                        <p>لغو رزرو</p>
+                    </div>
+                    <div class="col-md-3">
+                        <h4>تماس با ما</h4>
+                        <p><i class="fa fa-phone-square"></i>+09221709863</p>
+                        <p><i class="fa fa-envelope"></i>contact@gmail.com</p>
+                        <p><i class="fa fa-home"></i> علی آباد کتول خوابگاه پسران  </p>
+                    </div>
+                    <div class="col-md-3">
+                        <h4>مارا دنبال کنید</h4>
+                        <p><i class="fab fa-facebook"></i>TripTok@facebook</p>
+                        <p><i class="fab fa-youtube"></i>  |TripTokChannel</p>
+                        <p><i class="fab fa-instagram"></i>  TripTok_Official</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="madeby">
+                    <p class="copyright"> Made by <i class="fa fa-heart"></i> MANI ZARGAR</p>
+                </div>
+            </div>
+        </section>
+
+
+
+
+    </body>
+</html>
